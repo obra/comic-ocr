@@ -1,0 +1,7 @@
+transcripts.json
+transcripts_clean.json
+*.log
+*.tsv
+.batches/
+ocr
+.DS_Store
